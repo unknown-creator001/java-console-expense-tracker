@@ -2,6 +2,10 @@
 
 Record sample expenses, list and remove entries, and calculate totals by category using core Java.
 
+## Starter branch
+
+You are viewing the practice version. Incomplete service methods contain TODOs. Read the learning guide and create your own learning branch; the reference version remains on main.
+
 ## Start here
 
 This is a hands-on beginner project, not a production service. Use the **starter** branch to implement it yourself; **main** contains the completed reference implementation. Read [LEARNING.md](LEARNING.md) first and work through the milestones in order. The starter compiles and contains intentional TODOs; its tests will fail until the corresponding behavior is implemented.
